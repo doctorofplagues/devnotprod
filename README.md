@@ -61,21 +61,37 @@ Open http://<server-ip>:3000
 ### 📂 Project Structure
 
 node-docker-app/
+
 ├── src/
+
 │   ├── index.ts              # Entry point
+
 │   ├── routes/user.ts        # Example routes
+
 │   ├── controllers/          # API controllers
+
 │   └── services/             # Business logic
+
 ├── prisma/
+
 │   └── schema.prisma         # Prisma schema
+
 ├── .dockerignore
+
 ├── .npmrc
+
 ├── Dockerfile
+
 ├── docker-compose.yml
+
 ├── package.json
+
 ├── tsconfig.json
+
 ├── .env.example
+
 ├── .gitignore
+
 └── README.md
 
 ### Common Commands
